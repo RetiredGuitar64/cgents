@@ -1,0 +1,11 @@
+name: cgents
+version: 0.1.0
+
+authors:
+  - RetiredGuitar64 <retiredguitar64@qq.com>
+
+targets:
+  cgents:
+    main: src/cgents.cr
+
+crystal: '>= 1.20.2'
